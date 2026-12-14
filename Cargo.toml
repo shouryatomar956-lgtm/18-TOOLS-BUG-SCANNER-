@@ -1,0 +1,6 @@
+[package]
+name = "tools_bug_scanner"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
